@@ -1,0 +1,5 @@
+<?php
+
+return [
+  '/' => 'BlogController@index'
+];
